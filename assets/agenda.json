@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Loto de l’Amicale des anciens élèves de l’école Jeanne d’Arc",
-   "debut": "2026-11-22 17:00:00",
-   "fin": "2026-11-22 20:30:00",
-   "journee": false,
-   "lieu": "Salle des fêtes – Saint-André-de-Sangonis",
-   "url": "https://saintandredesangonis.fr/event/loto-de-lamicale-des-anciens-eleves-de-lecole-jeanne-darc-4/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
-    "largeur": 200,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Ateliers jeux à la bibliothèque",
    "debut": "2026-11-27 17:00:00",
    "fin": "2026-11-27 18:30:00",
