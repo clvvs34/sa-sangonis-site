@@ -2,6 +2,19 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
+   "titre": "Atelier de répit parental à Mozaïka",
+   "debut": "2026-11-27 10:00:00",
+   "fin": "2026-11-27 11:30:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-a-mozaika-2/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-Burn-Out-parental-Novembre-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Ateliers jeux à la bibliothèque",
    "debut": "2026-11-27 17:00:00",
    "fin": "2026-11-27 18:30:00",
@@ -41,6 +54,19 @@
    }
   },
   {
+   "titre": "Pour un café solidaire",
+   "debut": "2026-11-28 19:00:00",
+   "fin": "2026-11-28 21:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/pour-un-cafe-solidaire/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/affiche-cafe-solidaire-1-200x300.jpg",
+    "largeur": 200,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Loto de la Boule Dorée Joyeuse",
    "debut": "2026-11-29 17:00:00",
    "fin": "2026-11-29 20:30:00",
@@ -48,8 +74,8 @@
    "lieu": "Salle des fêtes – Saint-André-de-Sangonis",
    "url": "https://saintandredesangonis.fr/event/loto-de-la-boule-doree-joyeuse-4/",
    "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
-    "largeur": 200,
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/08/2026-PANNEAUX-LEDS-26-232x300.png",
+    "largeur": 232,
     "hauteur": 300
    }
   },
@@ -63,6 +89,32 @@
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-10-090410-211x300.jpg",
     "largeur": 211,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier de répit parental à Mozaïka",
+   "debut": "2026-12-04 10:00:00",
+   "fin": "2026-12-04 11:30:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-a-mozaika-3/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-Burn-Out-parental-Novembre-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier du vendredi soir – Lectures de contes et de comptines",
+   "debut": "2026-12-04 16:45:00",
+   "fin": "2026-12-04 18:30:00",
+   "journee": false,
+   "lieu": "EMS, 20 cours de la Liberté",
+   "url": "https://saintandredesangonis.fr/event/atelier-du-vendredi-soir-lectures-de-contes-et-de-comptines/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/IMAGES-PORTRAIT-200x300.jpg",
+    "largeur": 200,
     "hauteur": 300
    }
   },
@@ -93,6 +145,19 @@
    }
   },
   {
+   "titre": "Bain de Noël au profit de France Choroïderemie",
+   "debut": "2026-12-06 00:00:00",
+   "fin": "2026-12-06 23:59:59",
+   "journee": true,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/bain-de-noel-au-profit-de-france-choroideremie/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-24-093415-210x300.png",
+    "largeur": 210,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Loto",
    "debut": "2026-12-06 17:00:00",
    "fin": "2026-12-06 20:00:00",
@@ -102,6 +167,19 @@
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Loto-porcs-negres-1-207x300.png",
     "largeur": 207,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier du vendredi soir – Atelier créatif sur le thème de Noël",
+   "debut": "2026-12-11 16:45:00",
+   "fin": "2026-12-11 18:30:00",
+   "journee": false,
+   "lieu": "EMS, 20 cours de la Liberté",
+   "url": "https://saintandredesangonis.fr/event/atelier-du-vendredi-soir-atelier-creatif-sur-le-theme-de-noel/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/IMAGES-PORTRAIT-1-200x300.jpg",
+    "largeur": 200,
     "hauteur": 300
    }
   },
@@ -154,6 +232,19 @@
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
     "largeur": 200,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Le Cabaret Renversé",
+   "debut": "2026-12-29 18:30:00",
+   "fin": "2027-01-03 20:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/le-cabaret-renverse/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Le-Cabaret--214x300.png",
+    "largeur": 214,
     "hauteur": 300
    }
   },
