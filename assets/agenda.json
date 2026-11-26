@@ -54,19 +54,6 @@
    }
   },
   {
-   "titre": "Pour un café solidaire",
-   "debut": "2026-11-28 19:00:00",
-   "fin": "2026-11-28 21:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/pour-un-cafe-solidaire/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/affiche-cafe-solidaire-1-200x300.jpg",
-    "largeur": 200,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Loto de la Boule Dorée Joyeuse",
    "debut": "2026-11-29 17:00:00",
    "fin": "2026-11-29 20:30:00",
@@ -103,6 +90,19 @@
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-Burn-Out-parental-Novembre-212x300.jpg",
     "largeur": 212,
     "hauteur": 300
+   }
+  },
+  {
+   "titre": "Initiation aux carnets de voyage à l’aquarelle",
+   "debut": "2026-12-04 15:00:00",
+   "fin": "2026-12-04 16:30:00",
+   "journee": false,
+   "lieu": "Maison intergénérationnelle Paulette Ayot",
+   "url": "https://saintandredesangonis.fr/event/initiation-aux-carnets-de-voyage-a-laquarelle-10/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/04/Capture-decran-2026-04-02-094843-300x126.png",
+    "largeur": 300,
+    "hauteur": 126
    }
   },
   {
@@ -192,6 +192,19 @@
    "url": "https://saintandredesangonis.fr/event/ateliers-jeux-a-la-bibliotheque-8/",
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/790756347_958277870620272_3328949176693620269_n-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Alors on danse ?",
+   "debut": "2026-12-13 14:30:00",
+   "fin": "2026-12-13 16:30:00",
+   "journee": false,
+   "lieu": "Complexe sportif Raymond Boisset",
+   "url": "https://saintandredesangonis.fr/event/alors-on-danse-7/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/AFFICHE-DANSE-13-DEC-26-212x300.png",
     "largeur": 212,
     "hauteur": 300
    }
