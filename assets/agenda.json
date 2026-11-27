@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Atelier de répit parental à Mozaïka",
-   "debut": "2026-11-27 10:00:00",
-   "fin": "2026-11-27 11:30:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-a-mozaika-2/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-Burn-Out-parental-Novembre-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Ateliers jeux à la bibliothèque",
    "debut": "2026-11-27 17:00:00",
    "fin": "2026-11-27 18:30:00",
@@ -219,6 +206,19 @@
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
     "largeur": 200,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Marché de Noël",
+   "debut": "2026-12-18 00:00:00",
+   "fin": "2026-12-27 23:59:59",
+   "journee": true,
+   "lieu": "Place de l’Hôtel de Ville",
+   "url": "https://saintandredesangonis.fr/event/marche-de-noel-5/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-AFFICHES-A4-2-1-212x300.jpg",
+    "largeur": 212,
     "hauteur": 300
    }
   },
