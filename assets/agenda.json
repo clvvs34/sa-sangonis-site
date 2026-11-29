@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Loto de la Boule Dorée Joyeuse",
-   "debut": "2026-11-29 17:00:00",
-   "fin": "2026-11-29 20:30:00",
-   "journee": false,
-   "lieu": "Salle des fêtes – Saint-André-de-Sangonis",
-   "url": "https://saintandredesangonis.fr/event/loto-de-la-boule-doree-joyeuse-4/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/08/2026-PANNEAUX-LEDS-26-232x300.png",
-    "largeur": 232,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Festa Créa",
    "debut": "2026-12-01 13:30:00",
    "fin": "2026-12-01 16:00:00",
