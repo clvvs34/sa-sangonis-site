@@ -93,6 +93,19 @@
    }
   },
   {
+   "titre": "Atelier & Cie : prendre soin de soi et rester en forme en hiver",
+   "debut": "2026-12-06 16:00:00",
+   "fin": "2026-12-06 18:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-cie-prendre-soin-de-soi-et-rester-en-forme-en-hiver/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/ACie-6-dec-2026-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Loto",
    "debut": "2026-12-06 17:00:00",
    "fin": "2026-12-06 20:00:00",
@@ -106,15 +119,28 @@
    }
   },
   {
-   "titre": "Atelier du vendredi soir – Atelier créatif sur le thème de Noël",
-   "debut": "2026-12-11 16:45:00",
-   "fin": "2026-12-11 18:30:00",
+   "titre": "Parenthèse – atelier parents-bébés (0-3 ans)",
+   "debut": "2026-12-09 10:00:00",
+   "fin": "2026-12-09 11:30:00",
    "journee": false,
    "lieu": "EMS, 20 cours de la Liberté",
-   "url": "https://saintandredesangonis.fr/event/atelier-du-vendredi-soir-atelier-creatif-sur-le-theme-de-noel/",
+   "url": "https://saintandredesangonis.fr/event/parenthese-atelier-parent-bebe-0-3-ans-3/",
    "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/IMAGES-PORTRAIT-1-200x300.jpg",
-    "largeur": 200,
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/08/Parenthese-09.12.2026-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier de répit parental",
+   "debut": "2026-12-11 10:00:00",
+   "fin": "2026-12-11 11:30:00",
+   "journee": false,
+   "lieu": "EMS, 20 cours de la Liberté",
+   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-19/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/Repit-Parental-Pilates-11-12-2026-212x300.jpg",
+    "largeur": 212,
     "hauteur": 300
    }
   },
@@ -158,6 +184,32 @@
    }
   },
   {
+   "titre": "Cinéma",
+   "debut": "2026-12-17 18:00:00",
+   "fin": "2026-12-17 20:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/cinema-39/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/St-Andre-17-12-B-1-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier de répit parental",
+   "debut": "2026-12-17 19:30:00",
+   "fin": "2026-12-17 21:30:00",
+   "journee": false,
+   "lieu": "EMS, 20 cours de la Liberté",
+   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-20/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Repit-Parental-Massage-17-12-2026-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Marché de Noël",
    "debut": "2026-12-18 00:00:00",
    "fin": "2026-12-27 23:59:59",
@@ -166,6 +218,45 @@
    "url": "https://saintandredesangonis.fr/event/marche-de-noel-5/",
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-AFFICHES-A4-2-1-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier du vendredi soir – Décoration des sapins du marché de Noël",
+   "debut": "2026-12-18 16:45:00",
+   "fin": "2026-12-18 18:30:00",
+   "journee": false,
+   "lieu": "EMS, 20 cours de la Liberté",
+   "url": "https://saintandredesangonis.fr/event/atelier-du-vendredi-soir-atelier-creatif-sur-le-theme-de-noel/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/IMAGES-PORTRAIT-2-200x300.jpg",
+    "largeur": 200,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Raclette géante",
+   "debut": "2026-12-19 11:30:00",
+   "fin": "2026-12-19 14:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/raclette-geante/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/RACLETTE-GEANTE-MARCHE-DE-NOEL-2026-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Concours de pâtisserie",
+   "debut": "2026-12-19 15:00:00",
+   "fin": "2026-12-19 18:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/concours-de-patisserie/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Concours-de-Patisserie-2026-212x300.jpg",
     "largeur": 212,
     "hauteur": 300
    }
@@ -180,6 +271,45 @@
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
     "largeur": 200,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier créatif et chocolat chaud",
+   "debut": "2026-12-21 15:30:00",
+   "fin": "2026-12-21 17:30:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-creatif-et-chocolat-chaud/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Marche-de-Noel-2026-21.12.2026-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier créatif et chocolat chaud",
+   "debut": "2026-12-22 15:30:00",
+   "fin": "2026-12-22 17:30:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-creatif-et-chocolat-chaud-2/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Marche-de-Noel-2026-22.12.2026-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier créatif et chocolat chaud",
+   "debut": "2026-12-23 15:00:00",
+   "fin": "2026-12-23 18:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-creatif-et-chocolat-chaud-3/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Marche-de-Noel-2026-23.12.2026-212x300.jpg",
+    "largeur": 212,
     "hauteur": 300
    }
   },
