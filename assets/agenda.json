@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Festa Créa",
-   "debut": "2026-12-01 13:30:00",
-   "fin": "2026-12-01 16:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/festa-crea/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-10-090410-211x300.jpg",
-    "largeur": 211,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Atelier de répit parental à Mozaïka",
    "debut": "2026-12-04 10:00:00",
    "fin": "2026-12-04 11:30:00",
