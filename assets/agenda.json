@@ -340,6 +340,32 @@
    }
   },
   {
+   "titre": "Atelier jeux",
+   "debut": "2027-01-08 17:00:00",
+   "fin": "2027-01-08 18:30:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-jeux-3/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/Ateliers-jeux-debut-2027-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Portage de livres",
+   "debut": "2027-01-13 10:00:00",
+   "fin": "2027-01-13 12:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/portage-de-livres/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/Ateliers-jeux-debut-2027-1-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Concours de Belote",
    "debut": "2027-01-16 14:00:00",
    "fin": "2027-01-16 17:00:00",
@@ -348,6 +374,19 @@
    "url": "https://saintandredesangonis.fr/event/concours-de-belote-11/",
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/BELOTE-2026-2027-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Atelier jeux",
+   "debut": "2027-01-22 17:00:00",
+   "fin": "2027-01-22 18:30:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/atelier-jeux-4/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/Ateliers-jeux-debut-2027-212x300.png",
     "largeur": 212,
     "hauteur": 300
    }
