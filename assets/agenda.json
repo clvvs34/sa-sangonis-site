@@ -67,6 +67,19 @@
    }
   },
   {
+   "titre": "🏀 Match de basket : Seniors garçons",
+   "debut": "2026-12-05 20:00:00",
+   "fin": "2026-12-05 22:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/%f0%9f%8f%80-match-de-basket-seniors-garcons/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/IMAGES-PORTRAIT-3-200x300.jpg",
+    "largeur": 200,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Bain de Noël au profit de France Choroïderemie",
    "debut": "2026-12-06 00:00:00",
    "fin": "2026-12-06 23:59:59",
