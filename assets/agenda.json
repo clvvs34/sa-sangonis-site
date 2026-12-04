@@ -2,45 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Atelier de répit parental à Mozaïka",
-   "debut": "2026-12-04 10:00:00",
-   "fin": "2026-12-04 11:30:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-a-mozaika-3/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-Burn-Out-parental-Novembre-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
-   "titre": "Initiation aux carnets de voyage à l’aquarelle",
-   "debut": "2026-12-04 15:00:00",
-   "fin": "2026-12-04 16:30:00",
-   "journee": false,
-   "lieu": "Maison intergénérationnelle Paulette Ayot",
-   "url": "https://saintandredesangonis.fr/event/initiation-aux-carnets-de-voyage-a-laquarelle-10/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/04/Capture-decran-2026-04-02-094843-300x126.png",
-    "largeur": 300,
-    "hauteur": 126
-   }
-  },
-  {
-   "titre": "Atelier du vendredi soir – Lectures de contes et de comptines",
-   "debut": "2026-12-04 16:45:00",
-   "fin": "2026-12-04 18:30:00",
-   "journee": false,
-   "lieu": "EMS, 20 cours de la Liberté",
-   "url": "https://saintandredesangonis.fr/event/atelier-du-vendredi-soir-lectures-de-contes-et-de-comptines/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/IMAGES-PORTRAIT-200x300.jpg",
-    "largeur": 200,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Fête foraine",
    "debut": "2026-12-05 00:00:00",
    "fin": "2026-12-13 23:59:59",
