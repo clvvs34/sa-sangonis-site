@@ -2,45 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Fête foraine",
-   "debut": "2026-12-05 00:00:00",
-   "fin": "2026-12-13 23:59:59",
-   "journee": true,
-   "lieu": "Gymnase Raymond Boisset",
-   "url": "https://saintandredesangonis.fr/event/fete-foraine-4/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-AFFICHES-A4-1-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
-   "titre": "Repas de la fête",
-   "debut": "2026-12-05 19:00:00",
-   "fin": "2026-12-06 02:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/repas-de-la-fete/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/Repas-200x300.png",
-    "largeur": 200,
-    "hauteur": 300
-   }
-  },
-  {
-   "titre": "🏀 Match de basket : Seniors garçons",
-   "debut": "2026-12-05 20:00:00",
-   "fin": "2026-12-05 22:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/%f0%9f%8f%80-match-de-basket-seniors-garcons/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/IMAGES-PORTRAIT-3-200x300.jpg",
-    "largeur": 200,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Bain de Noël au profit de France Choroïderemie",
    "debut": "2026-12-06 00:00:00",
    "fin": "2026-12-06 23:59:59",
