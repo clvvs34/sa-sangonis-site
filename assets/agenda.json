@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Bain de Noël au profit de France Choroïderemie",
-   "debut": "2026-12-06 00:00:00",
-   "fin": "2026-12-06 23:59:59",
-   "journee": true,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/bain-de-noel-au-profit-de-france-choroideremie/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-24-093415-210x300.png",
-    "largeur": 210,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Parenthèse – atelier parents-bébés (0-3 ans)",
    "debut": "2026-12-09 10:00:00",
    "fin": "2026-12-09 11:30:00",
@@ -49,6 +36,19 @@
    "url": "https://saintandredesangonis.fr/event/ateliers-jeux-a-la-bibliotheque-8/",
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/790756347_958277870620272_3328949176693620269_n-212x300.jpg",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Braderie de Noël",
+   "debut": "2026-12-12 09:00:00",
+   "fin": "2026-12-12 17:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/braderie-de-noel-3/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/visuel-site-web-braderie-noel-DEC2026-spf34725-212x300.jpg",
     "largeur": 212,
     "hauteur": 300
    }
