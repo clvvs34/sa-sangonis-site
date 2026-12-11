@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Atelier de répit parental",
-   "debut": "2026-12-11 10:00:00",
-   "fin": "2026-12-11 11:30:00",
-   "journee": false,
-   "lieu": "EMS, 20 cours de la Liberté",
-   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-19/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/Repit-Parental-Pilates-11-12-2026-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Ateliers jeux à la bibliothèque",
    "debut": "2026-12-11 17:00:00",
    "fin": "2026-12-11 18:30:00",
@@ -145,15 +132,15 @@
    }
   },
   {
-   "titre": "Loto de l’Olympique Saint-Andréen",
-   "debut": "2026-12-20 17:00:00",
-   "fin": "2026-12-20 20:30:00",
+   "titre": "Méga Loto de Noël",
+   "debut": "2026-12-20 15:30:00",
+   "fin": "2026-12-20 20:00:00",
    "journee": false,
-   "lieu": "Salle des fêtes – Saint-André-de-Sangonis",
-   "url": "https://saintandredesangonis.fr/event/loto-de-los-porcs-negres-7/",
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/mega-loto-de-noel/",
    "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
-    "largeur": 200,
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/1-212x300.jpg",
+    "largeur": 212,
     "hauteur": 300
    }
   },
@@ -298,6 +285,19 @@
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/darons-assis-768x512-1-300x200.jpg",
     "largeur": 300,
     "hauteur": 200
+   }
+  },
+  {
+   "titre": "Théodore ou le silence des hommes",
+   "debut": "2027-02-02 20:00:00",
+   "fin": "2027-02-02 21:00:00",
+   "journee": false,
+   "lieu": "Maison intergénérationnelle Paulette Ayot",
+   "url": "https://saintandredesangonis.fr/event/theodore-ou-le-silence-des-hommes/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-11-111449-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
    }
   },
   {
