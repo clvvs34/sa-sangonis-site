@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Ateliers jeux à la bibliothèque",
-   "debut": "2026-12-11 17:00:00",
-   "fin": "2026-12-11 18:30:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/ateliers-jeux-a-la-bibliotheque-8/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/10/790756347_958277870620272_3328949176693620269_n-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Braderie de Noël",
    "debut": "2026-12-12 09:00:00",
    "fin": "2026-12-12 17:00:00",
