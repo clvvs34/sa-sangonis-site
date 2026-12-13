@@ -2,32 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Alors on danse ?",
-   "debut": "2026-12-13 14:30:00",
-   "fin": "2026-12-13 16:30:00",
-   "journee": false,
-   "lieu": "Complexe sportif Raymond Boisset",
-   "url": "https://saintandredesangonis.fr/event/alors-on-danse-7/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/AFFICHE-DANSE-13-DEC-26-212x300.png",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
-   "titre": "Loto de l’Amicale des Retraités Saint-Andréens",
-   "debut": "2026-12-13 17:00:00",
-   "fin": "2026-12-13 20:30:00",
-   "journee": false,
-   "lieu": "Salle des fêtes – Saint-André-de-Sangonis",
-   "url": "https://saintandredesangonis.fr/event/loto-de-lamicale-des-retraites-saint-andreens-2/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
-    "largeur": 200,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Cinéma",
    "debut": "2026-12-17 18:00:00",
    "fin": "2026-12-17 20:00:00",
