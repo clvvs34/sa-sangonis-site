@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Braderie de Noël",
-   "debut": "2026-12-12 09:00:00",
-   "fin": "2026-12-12 17:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/braderie-de-noel-3/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/visuel-site-web-braderie-noel-DEC2026-spf34725-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Alors on danse ?",
    "debut": "2026-12-13 14:30:00",
    "fin": "2026-12-13 16:30:00",
