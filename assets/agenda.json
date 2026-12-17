@@ -2,32 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Cinéma",
-   "debut": "2026-12-17 18:00:00",
-   "fin": "2026-12-17 20:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/cinema-39/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/St-Andre-17-12-B-1-212x300.png",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
-   "titre": "Atelier de répit parental",
-   "debut": "2026-12-17 19:30:00",
-   "fin": "2026-12-17 21:30:00",
-   "journee": false,
-   "lieu": "EMS, 20 cours de la Liberté",
-   "url": "https://saintandredesangonis.fr/event/atelier-de-repit-parental-20/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Repit-Parental-Massage-17-12-2026-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Marché de Noël",
    "debut": "2026-12-18 00:00:00",
    "fin": "2026-12-27 23:59:59",
@@ -158,6 +132,19 @@
    }
   },
   {
+   "titre": "Alors on danse ?",
+   "debut": "2026-12-31 14:30:00",
+   "fin": "2026-12-31 16:30:00",
+   "journee": false,
+   "lieu": "Complexe sportif Raymond Boisset",
+   "url": "https://saintandredesangonis.fr/event/alors-on-danse-8/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/AFFICHE-DANSE-13-DEC-26-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Réveillon 2027",
    "debut": "2026-12-31 19:30:00",
    "fin": "2027-01-01 02:00:00",
@@ -192,6 +179,19 @@
    "url": "https://saintandredesangonis.fr/event/portage-de-livres/",
    "image": {
     "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/Ateliers-jeux-debut-2027-1-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
+   "titre": "Oser sa danse",
+   "debut": "2027-01-13 18:30:00",
+   "fin": "2027-01-13 20:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/oser-sa-danse/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/MD.AFFICHE-DANSE-HEBDO-Trim.2-212x300.png",
     "largeur": 212,
     "hauteur": 300
    }
