@@ -6,7 +6,11 @@
       "titre": "Conseil municipal",
       "heure": "18:30",
       "lieu": "Salle du conseil municipal, Cours de la Place",
-      "video": null,
+      "video": {
+        "id": "2fgkP52svc8",
+        "titre": "Conseil municipal du 17 décembre -",
+        "duree": "32 min"
+      },
       "documents": [
         {
           "type": "ordre-du-jour",
