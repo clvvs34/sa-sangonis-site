@@ -210,6 +210,19 @@
    }
   },
   {
+   "titre": "Cérémonie des vœux 2027",
+   "debut": "2027-01-16 18:00:00",
+   "fin": "2027-01-16 20:30:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/voeux-du-maire-2/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/Affiche-voeux-212x300.png",
+    "largeur": 212,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Atelier jeux",
    "debut": "2027-01-22 17:00:00",
    "fin": "2027-01-22 18:30:00",
