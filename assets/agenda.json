@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Marché de Noël",
-   "debut": "2026-12-18 00:00:00",
-   "fin": "2026-12-27 23:59:59",
-   "journee": true,
-   "lieu": "Place de l’Hôtel de Ville",
-   "url": "https://saintandredesangonis.fr/event/marche-de-noel-5/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/2026-AFFICHES-A4-2-1-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Raclette géante",
    "debut": "2026-12-19 11:30:00",
    "fin": "2026-12-19 14:00:00",
