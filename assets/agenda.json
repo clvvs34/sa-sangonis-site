@@ -2,32 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Raclette géante",
-   "debut": "2026-12-19 11:30:00",
-   "fin": "2026-12-19 14:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/raclette-geante/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/RACLETTE-GEANTE-MARCHE-DE-NOEL-2026-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
-   "titre": "Concours de pâtisserie",
-   "debut": "2026-12-19 15:00:00",
-   "fin": "2026-12-19 18:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/concours-de-patisserie/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Concours-de-Patisserie-2026-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Méga Loto de Noël",
    "debut": "2026-12-20 15:30:00",
    "fin": "2026-12-20 20:00:00",
