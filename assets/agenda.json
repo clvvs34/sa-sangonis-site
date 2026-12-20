@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Méga Loto de Noël",
-   "debut": "2026-12-20 15:30:00",
-   "fin": "2026-12-20 20:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/mega-loto-de-noel/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/1-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Atelier créatif et chocolat chaud",
    "debut": "2026-12-21 15:30:00",
    "fin": "2026-12-21 17:30:00",
