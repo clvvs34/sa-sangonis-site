@@ -171,6 +171,28 @@
    }
   },
   {
+   "titre": "Commission des menus",
+   "debut": "2027-01-26 17:30:00",
+   "fin": "2027-01-26 19:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/commission-des-menus/",
+   "image": null
+  },
+  {
+   "titre": "Conférence – La résistance en cœur d’Hérault",
+   "debut": "2027-01-29 18:30:00",
+   "fin": "2027-01-29 20:00:00",
+   "journee": false,
+   "lieu": null,
+   "url": "https://saintandredesangonis.fr/event/conference-la-resistance-en-coeur-dherault/",
+   "image": {
+    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/12/La-resistance-en-coeur-237x300.jpeg",
+    "largeur": 237,
+    "hauteur": 300
+   }
+  },
+  {
    "titre": "Théodore ou le silence des hommes",
    "debut": "2027-02-02 20:00:00",
    "fin": "2027-02-02 21:00:00",
