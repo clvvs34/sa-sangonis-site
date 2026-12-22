@@ -3,19 +3,6 @@
  "evenements": [
   {
    "titre": "Atelier créatif et chocolat chaud",
-   "debut": "2026-12-21 15:30:00",
-   "fin": "2026-12-21 17:30:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/atelier-creatif-et-chocolat-chaud/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Marche-de-Noel-2026-21.12.2026-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
-   "titre": "Atelier créatif et chocolat chaud",
    "debut": "2026-12-22 15:30:00",
    "fin": "2026-12-22 17:30:00",
    "journee": false,
