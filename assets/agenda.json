@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Atelier créatif et chocolat chaud",
-   "debut": "2026-12-23 15:00:00",
-   "fin": "2026-12-23 18:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/atelier-creatif-et-chocolat-chaud-3/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Marche-de-Noel-2026-23.12.2026-212x300.jpg",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Loto de la Société des Chasseurs et Proriétaires",
    "debut": "2026-12-27 17:00:00",
    "fin": "2026-12-27 20:30:00",
