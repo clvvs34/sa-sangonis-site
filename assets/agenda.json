@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Loto de la Société des Chasseurs et Proriétaires",
-   "debut": "2026-12-27 17:00:00",
-   "fin": "2026-12-27 20:30:00",
-   "journee": false,
-   "lieu": "Salle des fêtes – Saint-André-de-Sangonis",
-   "url": "https://saintandredesangonis.fr/event/loto-de-la-societe-des-chasseurs-et-prorietaires/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2025/08/IMAGES-PORTRAIT-1-1-200x300.jpg",
-    "largeur": 200,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Le Cabaret Renversé",
    "debut": "2026-12-29 18:30:00",
    "fin": "2027-01-03 20:00:00",
