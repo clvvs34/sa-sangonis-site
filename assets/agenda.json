@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Le Cabaret Renversé",
-   "debut": "2026-12-29 18:30:00",
-   "fin": "2027-01-03 20:00:00",
-   "journee": false,
-   "lieu": null,
-   "url": "https://saintandredesangonis.fr/event/le-cabaret-renverse/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/Le-Cabaret--214x300.png",
-    "largeur": 214,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Alors on danse ?",
    "debut": "2026-12-31 14:30:00",
    "fin": "2026-12-31 16:30:00",
