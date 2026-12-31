@@ -2,19 +2,6 @@
  "source": "https://saintandredesangonis.fr/agenda/",
  "evenements": [
   {
-   "titre": "Alors on danse ?",
-   "debut": "2026-12-31 14:30:00",
-   "fin": "2026-12-31 16:30:00",
-   "journee": false,
-   "lieu": "Complexe sportif Raymond Boisset",
-   "url": "https://saintandredesangonis.fr/event/alors-on-danse-8/",
-   "image": {
-    "url": "https://saintandredesangonis.fr/wp-content/uploads/2026/11/AFFICHE-DANSE-13-DEC-26-212x300.png",
-    "largeur": 212,
-    "hauteur": 300
-   }
-  },
-  {
    "titre": "Réveillon 2027",
    "debut": "2026-12-31 19:30:00",
    "fin": "2027-01-01 02:00:00",
